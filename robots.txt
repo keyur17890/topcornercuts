@@ -1,0 +1,15 @@
+# TopCorner Cuts - Robots.txt
+# https://topcornercuts.com/robots.txt
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://topcornercuts.com/sitemap.xml
+
+# Disallow admin and private areas
+Disallow: /includes/
+Disallow: /components/
+
+# Allow all assets
+Allow: /assets/
